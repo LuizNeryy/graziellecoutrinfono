@@ -143,10 +143,6 @@ npm run build
 - **Formação:** UFMG
 - **Pós-graduação:** Atendimento Educacional Especializado e Neurociência da Aprendizagem
 
-## 🤝 Contribuição
-
-Este é um projeto profissional específico. Para sugestões ou melhorias, entre em contato através dos canais disponíveis no site.
-
 ## 📄 Licença
 
 Este projeto é de propriedade da Dra. Grazielle Coutrin e está protegido por direitos autorais.
