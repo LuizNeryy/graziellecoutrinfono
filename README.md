@@ -8,7 +8,9 @@
 
 ## 📋 Sobre o Projeto
 
-Website profissional da **Dra. Grazielle Coutrin**, fonoaudióloga graduada pela UFMG, especializada em atendimento fonoaudiológico para todas as idades. O site apresenta seus serviços, especialidades e oferece uma forma fácil de contato através do WhatsApp.
+Website profissional Feito por Luiz Neru para **Dra. Grazielle Coutrin**, fonoaudióloga graduada pela UFMG, especializada em atendimento fonoaudiológico para todas as idades. O site apresenta seus serviços, especialidades e oferece uma forma fácil de contato através do WhatsApp.
+
+## O aplicativo estará disponível em `https://luizneryy.github.io/graziellecoutrinfono/`
 
 ### ✨ Características Principais
 
@@ -35,37 +37,7 @@ Website profissional da **Dra. Grazielle Coutrin**, fonoaudióloga graduada pela
 - **Linguagem:** JavaScript (ES6+)
 - **Otimização CSS:** PostCSS + Autoprefixer
 
-## 🛠️ Instalação e Execução
-
-### Pré-requisitos
-
-- Node.js (versão 14 ou superior)
-- npm ou yarn
-
-### Passos para execução local
-
-```bash
-# Clone o repositório
-git clone https://github.com/LuizNeryy/graziellecoutrinfono.git
-
-# Entre no diretório do projeto
-cd graziellecoutrinfono
-
-# Instale as dependências
-npm install
-
-# Execute o projeto em modo de desenvolvimento
-npm start
-```
-
-O aplicativo estará disponível em `http://localhost:3000`
-
-## 📦 Scripts Disponíveis
-
-- `npm start` - Executa o app em modo de desenvolvimento
-- `npm run build` - Gera build de produção otimizado
-- `npm test` - Executa os testes
-- `npm run eject` - Remove a abstração do Create React App (irreversível)
+O aplicativo estará disponível em `https://luizneryy.github.io/graziellecoutrinfono/`
 
 ## 📁 Estrutura do Projeto
 
@@ -100,42 +72,6 @@ graziellecoutrinfono/
 ├── tailwind.config.js
 └── postcss.config.js
 ```
-
-## 🎨 Personalização
-
-### Cores do Tema
-
-O projeto utiliza um esquema de cores personalizado:
-
-- **Navy:** Tons de azul escuro para textos principais
-- **Emerald:** Verde esmeralda para elementos de destaque
-- **Slate:** Cinza suave para textos secundários
-
-### Componentes Modulares
-
-Cada seção do site é um componente independente, facilitando:
-- Manutenção
-- Reutilização
-- Testes isolados
-- Modificações futuras
-
-## 📱 Responsividade
-
-O site é totalmente responsivo e otimizado para:
-- 📱 Dispositivos móveis (320px+)
-- 📟 Tablets (768px+)
-- 💻 Desktops (1024px+)
-- 🖥️ Telas grandes (1440px+)
-
-## 🔧 Build para Produção
-
-```bash
-# Gerar build otimizado
-npm run build
-
-# A pasta 'build' conterá todos os arquivos prontos para deploy
-```
-
 ## 📞 Contato Profissional
 
 - **WhatsApp:** +55 (31) 98841-9723
