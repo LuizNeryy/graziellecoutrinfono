@@ -1,0 +1,35 @@
+[build]
+  # Diretório onde está o código
+  base = "."
+  
+  # Comando para fazer o build
+  command = "npm run build"
+  
+  # Diretório que será publicado (onde estão os arquivos finais)
+  publish = "build"
+
+[build.environment]
+  # Versão do Node.js
+  NODE_VERSION = "18"
+
+# Configurações para Single Page Application (SPA)
+# Redireciona todas as rotas para index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Headers de segurança
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Cache para arquivos estáticos
+[[headers]]
+  for = "/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
