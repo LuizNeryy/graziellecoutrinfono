@@ -67,7 +67,7 @@ dist
 
 # Gatsby files
 .cache/
-public
+# public (REMOVIDO - precisa no React!)
 
 # Storybook build outputs
 .out
